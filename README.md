@@ -78,4 +78,3 @@ Eventos/
 ## Contribuição
 
 Para contribuir com o projeto, faça um fork do repositório, implemente suas melhorias e envie um pull request. Sugestões de melhorias incluem interface gráfica, sistema de usuários múltiplos ou integração com bancos de dados.</content>
-<parameter name="filePath">c:\Users\User\workspace\Eventos\README.md
